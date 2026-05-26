@@ -1,0 +1,34 @@
+# Local IDE/editor state
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Conda / env files
+.env
+.venv/
+env/
+venv/
+
+# Datasets live outside the repository and are linked into data/
+data/
+*.h5
+*.mat
+
+# Training outputs
+checkpoint/
+logs/
+run_logs/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.out
+*.pid
+
+# Generated sweep configs
+configs/generated/
+
